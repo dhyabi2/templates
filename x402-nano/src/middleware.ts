@@ -6,7 +6,7 @@ export default x402Provider({
   debug: true,
   nano: {
     // Nano node RPC used to read the payer's send block
-    rpc: process.env.NANO_RPC_URL ?? "https://rpc.nano.to",
+    rpc: process.env.NANO_RPC_URL ?? "https://rainstorm.city/api",
     // Every block hash that paid for a call is appended here before the tool
     // runs, so the same block is refused again after a restart
     claimsFile: process.env.NANO_CLAIMS_FILE ?? "nano-claims.txt",

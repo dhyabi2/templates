@@ -34,8 +34,8 @@ Edit `.env` with your address:
 ```bash
 X402_NANO_WALLET=nano_YOUR_ADDRESS
 
-# Optional: Nano node RPC (defaults to https://rpc.nano.to)
-# NANO_RPC_URL=https://rpc.nano.to
+# Optional: Nano node RPC (defaults to https://rainstorm.city/api)
+# NANO_RPC_URL=https://rainstorm.city/api
 
 # Optional: where used block hashes are kept (defaults to ./nano-claims.txt)
 # NANO_CLAIMS_FILE=/var/lib/my-server/nano-claims.txt
@@ -54,7 +54,7 @@ The middleware is configured in `src/middleware.ts`:
 
 - **Default price:** `0.001` XNO per tool call (on `nano`, `price` is in XNO; the plugin converts it to raw, 1 XNO = 10^30 raw)
 - **Network:** `nano` (`nano:mainnet`)
-- **RPC:** `NANO_RPC_URL`, or `https://rpc.nano.to`
+- **RPC:** `NANO_RPC_URL`, or `https://rainstorm.city/api`
 - **Replay store:** `NANO_CLAIMS_FILE`, or `./nano-claims.txt`
 
 A paid call without payment gets a 402 offer with `extra.binding: "xno-binding/v1/rep"` and a fresh `extra.orderId`.
